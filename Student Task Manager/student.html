@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+    <div class="container">
+      <h1>Student Task Manager</h1>
+      <div class="task-input">
+        <input type="text" id="taskName" placeholder="Task name">
+        <select id="priority">
+          <option value="Low">Low</option>
+          <option value="Medium" selected>Medium</option>
+          <option value="High">High</option>
+        </select>
+        <button id="addBtn" type="button">Add Task</button>
+      </div>
+      <div class="filter-row">
+        <button data-filter="all" class="filter active">Show All</button>
+        <button data-filter="completed" class="filter">Completed</button>
+        <button data-filter="pending" class="filter">Pending</button>
+      </div>
+      <ol id="taskList"></ol>
+    </div>
+    <script src="student.js"></script>
+</body>
+</html> 
